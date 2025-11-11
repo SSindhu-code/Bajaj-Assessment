@@ -1,0 +1,5 @@
+com/example/webhook/model/GenerateWebhookRequest.class
+com/example/webhook/model/FinalQueryRequest.class
+com/example/webhook/model/GenerateWebhookResponse.class
+com/example/webhook/WebhookApplication.class
+com/example/webhook/service/WebhookService.class
